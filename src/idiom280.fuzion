@@ -1,0 +1,6 @@
+m.keys
+  .for_each(
+    key ->
+      if !(m.get(key).or_else -1 |> p)
+        _ := m.remove(key)
+  )
