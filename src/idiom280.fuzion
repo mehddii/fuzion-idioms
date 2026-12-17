@@ -1,6 +1,4 @@
-m.keys
-  .for_each(
-    key ->
-      if !(m.get(key).or_else -1 |> p)
-        _ := m.remove(key)
-  )
+m.items
+  .filter pair->!(p pair.values.1)
+  .for_each pair->
+    _ := m.remove pair.values.0
