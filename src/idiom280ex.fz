@@ -23,8 +23,8 @@ ex280 is
     # Removes (in-place) from the map the key value pairs that don't satisfy
     # the predicate p (e.g. the value is even).
     m.items
-      .filter pair->!(p pair.values.1)
+      .filter pair->!(p pair.1)
       .for_each pair->
-        _ := m.remove pair.values.0
+        _ := m.remove pair.0
 
     say m
